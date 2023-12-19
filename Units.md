@@ -5,7 +5,7 @@ Here are a few examples of unit creation:
     (define oscillator (unit/gen))
     (define mix (unit/mix (table :size 3)))
 
-    (-> oscillator (table :tempo (hz "C3")))
+    (-> oscillator (table :freq (hz "C3")))
     (-> mix
         (list (table :in (<- oscillator :sine)
               (table :in (<- oscillator :sub-pulse) :level 0.3)
